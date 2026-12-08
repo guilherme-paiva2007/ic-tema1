@@ -138,6 +138,8 @@ async function select(cidade) {
                     stroke: false
                 }
             }).addTo(map);
+            chart.data.datasets[0].data = [ 0,0 ]
+            chart.update();
 
             ind_estado.innerText = "-";
             ind_maiorfrp.innerText = "-";
