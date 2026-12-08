@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Tema 1 - Fogo e poluição atmosférica</title>
+    <link rel='stylesheet' href='/static/styles/main.css'>
+    <!-- <script src=""></script> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css" integrity="sha256-WdbqLCPNz8wdI4pj0sgfro615mrVokisx2mybHOChVA=" crossorigin="">
+    <script type="importmap">
+		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
+	</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <main style="height: 100vh; width: 100vw;">
+        <section id="map-container" style="height: 100%;">
+            <div id="map" style="height: 100%;"></div>
+        </section>
+        <section id="stats-container">
+            <h1 style="text-align: center; margin: 8px; text-wrap: nowrap;">Estatísticas de Fogo</h1>
+            <h2 style="margin: 8px; margin-top: 0px;">Pará</h2>
+            <p style="width: 80%; text-align: start;">Selecionado: <span id="selected-display">Nenhum</span></p>
+            <div id="list-cities">
+
+            </div>
+            <div id="graph-container">
+                <p><b>Estado:</b> <span id="ind-estado"></span> (<span id="qnt-focos">-</span> focos)</p>
+                <p><b>Relação Foco/pm2.5:</b> <span id="rel-foco-pm25">-</span></p>
+                <p><b>Maior FRP:</b> <span id="maior-frp"></span> | <b>Maior pm2.5:</b> <span id="maior-pm25"></span></p>
+                <canvas id="chart"></canvas>
+            </div>
+            <div id="legenda">
+                <p><u>pm2.5:</u> Material particulado de até 2.5 micrômetros de diâmetro.</p>
+                <p><u>FRP:</u> Fire Radiative Power (Potência Radiativa do Fogo).</p>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="/static/scripts/main.js"></script>
+</body>
+</html>
